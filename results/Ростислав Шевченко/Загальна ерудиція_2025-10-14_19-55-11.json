@@ -1,0 +1,112 @@
+{
+    "student_name": "Ростислав Шевченко",
+    "test_name": "Загальна ерудиція",
+    "date_time": "2025-10-14 19:55:11",
+    "score": {
+        "correct": 2,
+        "total": 10,
+        "percentage": 20.0
+    },
+    "results_details": [
+        {
+            "question": "Хто написав 'Мону Лізу'?",
+            "user_answer": [
+                1
+            ],
+            "correct_answer": [
+                1
+            ],
+            "is_correct": true
+        },
+        {
+            "question": "Яка планета є найбільшою в Сонячній системі?",
+            "user_answer": [
+                3
+            ],
+            "correct_answer": [
+                2
+            ],
+            "is_correct": false
+        },
+        {
+            "question": "Скільки континентів на Землі?",
+            "user_answer": [
+                0
+            ],
+            "correct_answer": [
+                2
+            ],
+            "is_correct": false
+        },
+        {
+            "question": "В якій країні знаходиться Ейфелева вежа?",
+            "user_answer": [
+                1
+            ],
+            "correct_answer": [
+                3
+            ],
+            "is_correct": false
+        },
+        {
+            "question": "Хто винайшов телефон?",
+            "user_answer": [
+                2
+            ],
+            "correct_answer": [
+                1
+            ],
+            "is_correct": false
+        },
+        {
+            "question": "Який океан є найбільшим?",
+            "user_answer": [
+                1
+            ],
+            "correct_answer": [
+                2
+            ],
+            "is_correct": false
+        },
+        {
+            "question": "На якому континенті живуть пінгвіни?",
+            "user_answer": [
+                2
+            ],
+            "correct_answer": [
+                3
+            ],
+            "is_correct": false
+        },
+        {
+            "question": "Хто був першою людиною в космосі?",
+            "user_answer": [
+                3
+            ],
+            "correct_answer": [
+                1
+            ],
+            "is_correct": false
+        },
+        {
+            "question": "В якому місті проходили перші сучасні Олімпійські ігри?",
+            "user_answer": [
+                0
+            ],
+            "correct_answer": [
+                3
+            ],
+            "is_correct": false
+        },
+        {
+            "question": "Зі скількох гравців складається футбольна команда на полі?",
+            "user_answer": [
+                2
+            ],
+            "correct_answer": [
+                2
+            ],
+            "is_correct": true
+        }
+    ]
+}
